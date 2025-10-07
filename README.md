@@ -29,16 +29,6 @@
 
 👋 Hello! I'm **Bidyadhar Sahu**, a passionate **Cloud Developer** and **Blockchain Enthusiast** dedicated to building innovative, scalable, and secure solutions.  
 
-### 💻 **Current Work**
-🔭 **Working On:**  
-- [SecureVault DApp](https://securevault.example.com) - Decentralized application for secure data management.  
-
-👯 **Collaborating On:**  
-- [AI-Driven Blockchain Analyzer](https://blockchainanalyzer.example.com) - Combining AI and blockchain for actionable insights.  
-
-🤝 **Seeking Help With:**  
-- [Decentralized Identity Protocol](https://decentralizedid.example.com) - Revolutionizing identity management using blockchain.  
-
 🌱 **Currently Learning:**  
 - Advanced Smart Contract Optimization  
 - Web3 Frameworks & Chainlink Integrations  
@@ -50,7 +40,7 @@
 
 
 👨‍💻 **Portfolio:**  
-- [My Portfolio Website](https://bidyadharsahu.in)  
+- [My Portfolio Website](https://bidyadharsahu.tech)  
 
 
 ## 🌐 Connect With Me
