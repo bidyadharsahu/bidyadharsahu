@@ -40,7 +40,7 @@
 
 
 👨‍💻 **Portfolio:**  
-- [My Portfolio Website](https://bidyadharsahu.tech)  
+- [My Portfolio Website](https://bidyadhar.me)  
 
 
 ## 🌐 Connect With Me
