@@ -79,10 +79,9 @@
 
 | Timeline | Role & Organization | Focus & Impact |
 | :--- | :--- | :--- |
-| **2025 – Present** | **Lead Developer & Freelancer** · *Bidyadhar.dev* | End-to-end technical execution for global clients — from product architecture & smart contract audits to cloud deployment. |
+| **2025 – Present** | **Lead Developer & Freelancer** · *Bidyadhar.me* | End-to-end technical execution for global clients — from product architecture & smart contract audits to cloud deployment. |
 | **2024** | **Full-Stack & AR Developer** · *Freelance* | Built zero-download WebAR applications, contactless QR ordering systems, and custom web platforms. |
 | **2023** | **Blockchain Developer** · *Freelance* | Engineered decentralized applications (dApps), Solidity smart contracts, and Web3 architectures for early-stage startups. |
-| **2022 – Present** | **B.Tech CSE Student** · *NIST University, Berhampur* | Core focus on Full-Stack Web Engineering, Cloud Computing, and Blockchain Technology. |
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="Animated Gradient Divider" />
