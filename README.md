@@ -40,7 +40,7 @@
   <tr>
     <td width="60%" valign="top">
       <p>
-        👋 <b>Namaste!</b> I'm <b>Bidyadhar Sahu</b> (<code>Bidyadhar</code>), a <b>Cloud Developer</b>, <b>Full-Stack Engineer</b>, and <b>Blockchain Enthusiast</b> from Odisha, India — pursuing B.Tech in Computer Science & Engineering at <b>NIST University, Berhampur</b>.
+        👋 <b>Namaste!</b> I'm <b>Bidyadhar Sahu</b> (<code>Bidyadhar</code>), a <b>Cloud Developer</b>, <b>Full-Stack Engineer</b>, and <b>Blockchain Enthusiast</b> from Odisha, India</b>.
       </p>
       <p>
         I build scalable cloud-native platforms, decentralized Web3 applications, and browser-based Augmented Reality (<b>WebAR</b>) experiences for startups and global freelance clients.
@@ -50,7 +50,6 @@
   "name": "Bidyadhar Sahu",
   "brand": "Bidyadhar.dev",
   "location": "Odisha, India",
-  "education": "B.Tech CSE @ NIST University (2022 - Present)",
   "focus": ["Cloud (AWS & Azure)", "Full-Stack", "Web3", "WebAR"],
   "portfolio": "https://www.bidyadhar.me/",
   "freelance": "Open for Global Projects & Consulting"
