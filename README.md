@@ -1,7 +1,7 @@
 <!-- Animated Hero Title & Role Switcher -->
 <div align="center">
   <a href="https://www.bidyadhar.me/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=3500&pause=4000&color=38BDF8&center=true&vCenter=true&width=760&height=60&lines=Hi%2C+I'm+Bidyadhar+Sahu+%F0%9F%91%8B+(Bidyadhar.dev)" alt="Bidyadhar Sahu" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=3500&pause=4000&color=38BDF8&center=true&vCenter=true&width=760&height=60&lines=Hi%2C+I'm+Bidyadhar+Sahu+%F0%9F%91%8B+(Bidyadhar.me)" alt="Bidyadhar Sahu" />
   </a>
   <br/>
   <a href="https://www.bidyadhar.me/">
@@ -40,7 +40,7 @@
   <tr>
     <td width="60%" valign="top">
       <p>
-        👋 <b>Namaste!</b> I'm <b>Bidyadhar Sahu</b> (<code>Bidyadhar.dev</code>), a <b>Cloud Developer</b>, <b>Full-Stack Engineer</b>, and <b>Blockchain Enthusiast</b> from Odisha, India — pursuing B.Tech in Computer Science & Engineering at <b>NIST University, Berhampur</b>.
+        👋 <b>Namaste!</b> I'm <b>Bidyadhar Sahu</b> (<code>Bidyadhar</code>), a <b>Cloud Developer</b>, <b>Full-Stack Engineer</b>, and <b>Blockchain Enthusiast</b> from Odisha, India — pursuing B.Tech in Computer Science & Engineering at <b>NIST University, Berhampur</b>.
       </p>
       <p>
         I build scalable cloud-native platforms, decentralized Web3 applications, and browser-based Augmented Reality (<b>WebAR</b>) experiences for startups and global freelance clients.
