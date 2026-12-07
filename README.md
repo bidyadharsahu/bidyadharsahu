@@ -1,12 +1,11 @@
-<!-- Animated Waving Hero Header -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1A73E8,100:7C3AED&height=220&section=header&text=Bidyadhar%20Sahu&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Cloud%20Developer%20%7C%20Full-Stack%20%26%20Web3%20Engineer%20%7C%20WebAR%20Builder&descSize=18&descAlignY=56" width="100%" alt="Bidyadhar Sahu Header" />
-</div>
-
-<!-- Animated Multi-Line Typing Intro -->
+<!-- Animated Hero Title & Role Switcher -->
 <div align="center">
   <a href="https://www.bidyadhar.me/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Namaste+%F0%9F%99%8F+I'm+Bidyadhar+Sahu+(Bidyadhar.dev);Cloud+Developer+(AWS+%26+Azure)+%26+Full-Stack+Engineer;Blockchain+%26+Web3+Architect+(Solidity+%7C+Hardhat+%7C+Chainlink);WebAR+%26+Immersive+3D+Builder+(Three.js+%7C+A-Frame);CSE+@+NIST+University+%7C+Open+for+Global+Freelance+%F0%9F%9A%80" alt="Typing Animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=3500&pause=4000&color=38BDF8&center=true&vCenter=true&width=760&height=60&lines=Hi%2C+I'm+Bidyadhar+Sahu+%F0%9F%91%8B+(Bidyadhar.dev)" alt="Bidyadhar Sahu" />
+  </a>
+  <br/>
+  <a href="https://www.bidyadhar.me/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=760&height=45&lines=Cloud+Developer+(AWS+%26+Azure)+%7C+Full-Stack+Engineer;Blockchain+%26+Web3+Architect+(Solidity+%7C+Hardhat+%7C+Chainlink);WebAR+%26+Immersive+3D+Builder+(Three.js+%7C+A-Frame);CSE+@+NIST+University+%7C+Open+for+Global+Freelance+%F0%9F%9A%80" alt="Developer Roles" />
   </a>
 </div>
 
@@ -63,8 +62,8 @@
         <li>📫 <b>Direct Email:</b> <a href="mailto:bidyadhar.sahu@gmail.com">bidyadhar.sahu@gmail.com</a> · <a href="mailto:bidyadhar.sahu.cse.2022@nist.edu">bidyadhar.sahu.cse.2022@nist.edu</a></li>
       </ul>
     </td>
-    <td width="40%" align="center" valign="middle">
-      <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="320" alt="Web Development Animation" />
+    <td width="40%" align="center" valign="top">
+      <img src="https://user-images.githubusercontent.com/74038190/212750999-42ff8a64-dad8-4772-9648-849968543991.gif" width="320" alt="Coding Animation" />
       <br/><br/>
       <a href="https://www.bidyadhar.me/">
         <img src="https://img.shields.io/badge/Explore%20Live%20Portfolio-bidyadhar.me-38BDF8?style=for-the-badge&logo=vercel&logoColor=black" alt="Explore Live Portfolio" />
@@ -188,24 +187,19 @@
 ## 📊 GitHub Analytics & Live Activity
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=bidyadharsahu&theme=tokyonight&no-bg=true&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
+  <a href="https://github.com/bidyadharsahu?tab=repositories">
+    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fbidyadharsahu&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&logo=github&color=1A73E8&labelColor=0F172A" alt="Public Repositories" />
+  </a>
+  <a href="https://github.com/bidyadharsahu?tab=followers">
+    <img src="https://img.shields.io/github/followers/bidyadharsahu?label=Followers&style=for-the-badge&logo=github&color=38BDF8&labelColor=0F172A" alt="GitHub Followers" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=bidyadharsahu&label=Profile+Views&color=7C3AED&style=for-the-badge" alt="Profile Views" />
 </div>
 
 <br/>
 
-<table align="center">
-  <tr>
-    <td align="center" width="50%">
-      <img src="https://github-readme-stats.vercel.app/api?username=bidyadharsahu&show_icons=true&theme=tokyonight&hide_border=true" width="100%" alt="Bidyadhar Sahu GitHub Stats" />
-    </td>
-    <td align="center" width="50%">
-      <img src="https://streak-stats.demolab.com?user=bidyadharsahu&theme=tokyonight&hide_border=true" width="100%" alt="Bidyadhar Sahu GitHub Streak" />
-    </td>
-  </tr>
-</table>
-
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bidyadharsahu&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com?user=bidyadharsahu&theme=tokyonight&hide_border=true" alt="Bidyadhar Sahu GitHub Streak" />
 </div>
 
 <br/>
@@ -218,10 +212,10 @@
   <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="Animated Gradient Divider" />
 </p>
 
-## ✨ Quote & Connect
+## ✨ Philosophy & Closing
 
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3800&pause=2000&color=94A3B8&center=true&vCenter=true&width=760&height=45&lines=%22Code+with+clarity%2C+architect+for+scale%2C+craft+with+devotion.%22;%22From+Smart+Contracts+to+Cloud+%26+WebAR+%E2%80%94+building+what's+next.%22" alt="Animated Developer Philosophy" />
 </div>
 
 <br/>
@@ -229,10 +223,11 @@
 <div align="center">
   <b>Namaste 🙏 · ନମସ୍କାର · नमस्ते</b>
   <br/>
-  <sub>Available for Cloud Architecture, Full-Stack Builds, Smart Contracts & WebAR Projects — <a href="https://www.bidyadhar.me/">Visit bidyadhar.me</a></sub>
+  <sub>Crafted with Devotion by Bidyadhar Sahu ✨ · <a href="https://www.bidyadhar.me/">Visit bidyadhar.me</a></sub>
 </div>
 
-<!-- Animated Waving Footer -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:1A73E8,100:0F172A&height=120&section=footer&text=Crafted%20with%20Devotion%20by%20Bidyadhar%20Sahu&fontSize=18&fontColor=FFFFFF&animation=twinkling&fontAlignY=72" width="100%" alt="Bidyadhar Sahu Footer" />
-</div>
+<br/>
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="Fading Animated Line" />
+</p>
