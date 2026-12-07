@@ -1,7 +1,7 @@
 <!-- Animated Hero Title & Role Switcher -->
 <div align="center">
   <a href="https://www.bidyadhar.me/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=3500&pause=4000&color=38BDF8&center=true&vCenter=true&width=760&height=60&lines=Hi%2C+I'm+Bidyadhar+Sahu+%F0%9F%91%8B+(Bidyadhar.me)" alt="Bidyadhar Sahu" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=3500&pause=4000&color=38BDF8&center=true&vCenter=true&width=760&height=60&lines=Hi%2C+I'm+Bidyadhar+Sahu+%F0%9F%91%8B+" alt="Bidyadhar Sahu" />
   </a>
   <br/>
   <a href="https://www.bidyadhar.me/">
