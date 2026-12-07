@@ -22,7 +22,7 @@
   <a href="https://medium.com/@bidyadhar.sahu.cse.2022">
     <img src="https://img.shields.io/badge/Medium-Articles-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
   </a>
-  <a href="mailto:bidyadhar.sahu@gmail.com">
+  <a href="mailto:sahubdhar@gmail.com">
     <img src="https://img.shields.io/badge/Email-Reach%20Out-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=bidyadharsahu&label=Profile+Views&color=7C3AED&style=for-the-badge" alt="Profile Views" />
@@ -58,7 +58,7 @@
       <ul>
         <li>🌱 <b>Currently Exploring:</b> Advanced Smart Contract Optimization, Chainlink Integrations & Serverless Cloud Architectures</li>
         <li>💬 <b>Ask Me About:</b> AWS / Azure Cloud Solutions, Solidity & Web3 dApps, Next.js Full-Stack Systems, and WebAR</li>
-        <li>📫 <b>Direct Email:</b> <a href="mailto:bidyadhar.sahu@gmail.com">bidyadhar.sahu@gmail.com</a> · <a href="mailto:bidyadhar.sahu.cse.2022@nist.edu">bidyadhar.sahu.cse.2022@nist.edu</a></li>
+        <li>📫 <b>Direct Email:</b> <a href="mailto:sahubdhar@gmail.com">sahubdhar@gmail.com</a> · <a href="mailto:bidyadhar.sahu.cse.2022@nist.edu">bidyadhar.sahu.cse.2022@nist.edu</a></li>
       </ul>
     </td>
     <td width="40%" align="center" valign="top">
