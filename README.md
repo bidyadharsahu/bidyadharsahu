@@ -40,7 +40,7 @@
   <tr>
     <td width="60%" valign="top">
       <p>
-        👋 <b>Namaste!</b> I'm <b>Bidyadhar Sahu</b> (<code>Bidyadhar</code>), a <b>Cloud Developer</b>, <b>Full-Stack Engineer</b>, and <b>Blockchain Enthusiast</b> from Odisha, India</b>.
+        👋 <b>Namaste!</b> I'm <b>Bidyadhar Sahu</b>, a <b>Cloud Developer</b>, <b>Full-Stack Engineer</b>, and <b>Blockchain Enthusiast</b> from Odisha, India</b>.
       </p>
       <p>
         I build scalable cloud-native platforms, decentralized Web3 applications, and browser-based Augmented Reality (<b>WebAR</b>) experiences for startups and global freelance clients.
